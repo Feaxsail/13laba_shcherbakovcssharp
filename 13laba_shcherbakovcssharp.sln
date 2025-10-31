@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "13laba_shcherbakovcssharp", "13laba_shcherbakovcssharp\13laba_shcherbakovcssharp.csproj", "{4ADADB67-E323-4C1C-8046-5B5415EA1975}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tudu", "Tudu\Tudu.csproj", "{AA7A06BF-7A04-457A-82D6-E6113221D7CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4ADADB67-E323-4C1C-8046-5B5415EA1975}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ADADB67-E323-4C1C-8046-5B5415EA1975}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ADADB67-E323-4C1C-8046-5B5415EA1975}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ADADB67-E323-4C1C-8046-5B5415EA1975}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA7A06BF-7A04-457A-82D6-E6113221D7CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA7A06BF-7A04-457A-82D6-E6113221D7CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA7A06BF-7A04-457A-82D6-E6113221D7CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA7A06BF-7A04-457A-82D6-E6113221D7CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DE03D773-F511-44FC-A88D-369A92482F38}
+	EndGlobalSection
+EndGlobal
